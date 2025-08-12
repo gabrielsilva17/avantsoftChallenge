@@ -336,3 +336,18 @@ Optei por criar um sistema robusto de normalização que:
 - Border radius e shadows padronizados
 
 ---
+
+### PRINTS DO SISTEMA
+
+- Login
+
+![Tela de login](docs/login.png)
+
+- Listagem de usuários
+![Tela de usuarios](docs/listagemUsuarios.png)
+
+- Estatísticas
+![Tela de estatisticas](docs/estatisticas.png)
+
+- Resultado dos testes
+  ![Tela de testes](docs/resultadosTestes.png)
